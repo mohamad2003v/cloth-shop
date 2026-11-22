@@ -1,13 +1,26 @@
 import { Carousel } from '@mantine/carousel';
+import { Image } from '@mantine/core';
 
-function Slider() {
+function Slider({styleContain}) {
+  const noPictureSrc = "/public/img/no-image.jpg";
+  const images = [
+     "https://api.elinorboutique.com/storage/775a1a5a-0b66-4d10-a650-96ae5e492f7a/Elegant-Persian-Black-Friday-Banner.webp",
+     "https://api.elinorboutique.com/storage/627b1c5a-92b9-42d9-8426-f34e7664b1dc/banner-general.webp"
+  ];
+  const sliderImage = images.length > 0 ? images : [noPictureSrc];
+
+
   return (
-    <Carousel withIndicators height={200}>
-      <Carousel.Slide>1</Carousel.Slide>
-      <Carousel.Slide>2</Carousel.Slide>
-      <Carousel.Slide>3</Carousel.Slide>
-      <Carousel.Slide>4</Carousel.Slide>
-      <Carousel.Slide>5</Carousel.Slide>
+    <Carousel className={styleContain} withIndicators height="100%" controlsOffset="xl" controlSize={60} emblaOptions={{loop:true}}>
+      {
+        sliderImage.map(
+          (src,index)=> (
+            <Carousel.Slide key={index}>
+              <Image radius="lg" h="100%" w="100%" src={src} fit='contain' />
+            </Carousel.Slide>
+          )
+        )
+      }
       
     </Carousel>
   );

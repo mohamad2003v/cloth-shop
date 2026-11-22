@@ -1,13 +1,11 @@
-import Header from "../Header/Header.jsx"
-
+import style from "./content.module.css"
+import Slider from "../../Components/Slider/Slider.jsx"
 const Content = () => {
   return (
-    <div>
-        <Slider />
-        dsjkfbhkjhgbk kajbhsjkdbkj kasjbhd
-        askdbhj
-        alsjbhdjkn
-        <askbdjhaksd />aljksdnl
+    <div className={style.content}>
+      <div className={style.sliderContainer}>
+        <Slider styleContain={style.slider} />
+      </div>
     </div>
   )
 }
