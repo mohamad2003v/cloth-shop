@@ -16,6 +16,7 @@
     "@trpc/tanstack-react-query": "^11.19.0",
     "axios": "^1.20.0",
     "embla-carousel": "^8.5.2",
+    "embla-carousel-autoplay": "^8.5.2",
     "embla-carousel-react": "^8.5.2",
     "formik": "^2.4.9",
     "react": "^19.3.1",

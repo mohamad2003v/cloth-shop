@@ -42,12 +42,13 @@ li:hover{
     width:90%;
     height:0px;
     top:40px;
+    z-index: 100;
     margin: 0 auto;
     /* display: none; */
     transition: 0.3s;
     overflow: hidden;
     visibility: hidden;
-    background-color: #FFA9A9;
+    background-color: #f7fbff;
 }
 .modal:hover{
     height:580px;
