@@ -6,7 +6,6 @@ const Landing = () => {
     <div>
         <Header/>
         <Content />
-        
     </div>
   )
 }

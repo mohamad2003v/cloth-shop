@@ -1,6 +1,6 @@
 import { Image } from "@mantine/core"
 import style from "./card.module.css"
-const Card = ({src , title}) => {
+const Card1 = ({src , title}) => {
   return (
     <div className={style.contain}>
         <Image className={style.image} radius="lg" h="85%" w="100%" src={src} fit='fill' />
@@ -9,4 +9,4 @@ const Card = ({src , title}) => {
   )
 }
 
-export default Card
+export default Card1
