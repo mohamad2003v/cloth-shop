@@ -9,12 +9,13 @@
     border-bottom-right-radius: 15px;
 }
 .cat{
-    /* border:1px solid #000; */
+    border-top:1px solid #999;
     height:300px;
     display: flex;
     justify-content: center;
     align-items: center;
     padding-right: 10px;
+    gap:50px;
 }
 .right1{
     height: 100%;
@@ -83,10 +84,11 @@
 }
 
 .about{
-    /* border:1px solid #000; */
+    border-top:1px solid #999;
     display: flex;
     width:100%;
     padding-right: 10px;
+    gap:50px;
 
 }
 .right2{
@@ -99,6 +101,7 @@
 .h3{
     /* border:1px solid #000; */
     text-align: start;
+    font-size: 16px;
 }
 .moreClose{
     height:80px;
@@ -114,4 +117,28 @@
     /* border: 1px solid #000; */
     width:22%;
 }
-
+.enamad{
+    border: 1px solid #000;
+    width:50%;
+    height:300px;
+}
+.devContain{
+    border-top:1px solid #999;
+    display: flex;
+    flex-flow:row nowrap;
+    justify-content: space-between;
+    padding: 20px;
+    font-size: 14px;
+}
+.developer{
+    display: flex;
+    justify-content: center;
+    flex-flow:row-reverse nowrap;
+    align-items: center;
+    gap:0px;
+    text-wrap: nowrap;
+}
+.nav{
+    padding:2px;
+    font-size: 14px;
+}

@@ -1,6 +1,7 @@
 import { useState } from "react"
 import Cat from "./Cat"
 import style from "./footer.module.css"
+import { NavLink } from "@mantine/core"
 const Footer = () => {
   const [door, setDoor] = useState(style.moreClose)
 
@@ -47,11 +48,12 @@ const Footer = () => {
         </div>
 
         <div className={style.left2}>
-          <div className="enamad"></div>
+          <div className={style.enamad}></div>
         </div>
       </div>
-      <div className="developer">
-        
+      <div className={style.devContain}>
+        <p className={style.siteName} >کلیه حقوق این وب سایت به الینور تعلق دارد</p>
+        <p className={style.developer} >Copyright  <NavLink className={style.nav} label="elinorboutique.com" href="#"></NavLink> Designed By <NavLink className={style.nav} label="MAMAD" href="#"></NavLink></p>
       </div>
     </div>
   )

@@ -7,9 +7,9 @@ const Content = () => {
     <div className={style.content}>
       <div className={style.sliderContainer}>
         <Slider styleContain={style.slider} />
-        <Divider title="پر فروش ترین ها" />
-        <Card1Wrapper />
       </div>
+      <Divider title="پر فروش ترین ها" />
+      <Card1Wrapper />
     </div>
   );
 };
