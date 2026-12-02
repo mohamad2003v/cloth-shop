@@ -1,7 +1,0 @@
-.container{
-    border:1px solid #000;
-    display:flex;
-    flex-flow: row wrap;
-    justify-content: start;
-    gap:3rem;
-}

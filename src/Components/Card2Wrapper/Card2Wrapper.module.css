@@ -1,0 +1,9 @@
+.container{
+    /* border:1px solid red; */
+    height:32rem;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    align-items: start;
+    gap:10px;
+}

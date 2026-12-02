@@ -49,11 +49,12 @@ const Footer = () => {
 
         <div className={style.left2}>
           <div className={style.enamad}></div>
+          <div className={style.enamad}></div>
         </div>
       </div>
       <div className={style.devContain}>
         <p className={style.siteName} >کلیه حقوق این وب سایت به الینور تعلق دارد</p>
-        <p className={style.developer} >Copyright  <NavLink className={style.nav} label="elinorboutique.com" href="#"></NavLink> Designed By <NavLink className={style.nav} label="MAMAD" href="#"></NavLink></p>
+        <div className={style.developer} >Copyright  <NavLink className={style.nav} label="elinorboutique.com" href="#"></NavLink> Designed By <NavLink className={style.nav} label="MAMAD" href="#"></NavLink></div>
       </div>
     </div>
   )

@@ -1,8 +1,9 @@
 .header{
     max-height:160px ;
-    width: 90%;
+    width: 100%;
     margin: 0 auto;
     background-color: #B8D9FF;
     /* box-shadow: 0px 10px 15px 5px #B8D9FF; */
     position: relative;
+    z-index: 99;
 }

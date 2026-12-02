@@ -14,12 +14,12 @@ function Slider({styleContain}) {
 
 
   return (
-    <Carousel styles={{indicator:{height:"0.5rem"}}} className={styleContain} withIndicators height="100%" controlsOffset="10%" controlSize={60} emblaOptions={{loop:true}} plugins={[autoPlay]} onMouseEnter={autoPlay.stop} onMouseLeave={() => autoPlay.play()} >
+    <Carousel styles={{indicator:{height:"0.5rem"}}} className={styleContain} withIndicators height="100%"  controlsOffset="00%" controlSize={60} emblaOptions={{loop:true}} plugins={[autoPlay]} onMouseEnter={autoPlay.stop} onMouseLeave={() => autoPlay.play()} >
       {
         sliderImage.map(
           (src,index)=> (
             <Carousel.Slide key={index}>
-              <Image radius="lg" h="100%" w="100%" src={src} fit='contain' />
+              <Image radius="lg" h="100%" w="100%" src={src} fit='cover' />
             </Carousel.Slide>
           )
         )
